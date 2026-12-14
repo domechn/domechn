@@ -113,6 +113,8 @@ Privacy-first crypto & stock portfolio tracker for macOS, Windows, Linux and iOS
 <div align="center">
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Build a Privacy Dapp on AWS with Nitro Enclaves](https://domc.me/en/posts/aws-nitro-enclave-privacy-app)
+- [如何在 AWS 上使用 Nitro Enclave 去做一个隐私 Dapp](https://domc.me/zh/posts/aws-nitro-enclave-privacy-app)
 - [AgentCore Payments × x402 × Privy: Running It Locally](https://domc.me/en/posts/agentcore-payments-x402-privy)
 - [AgentCore Payments × x402 × Privy：本地复现](https://domc.me/zh/posts/agentcore-payments-x402-privy)
 - [Collecting EKS Audit Logs Across AWS Accounts](https://domc.me/en/posts/cross-account-eks-audit-log-collection)
@@ -121,8 +123,6 @@ Privacy-first crypto & stock portfolio tracker for macOS, Windows, Linux and iOS
 - [Claude Fable 5 与 Mythos 5：新的顶级模型，以及什么时候该用它](https://domc.me/zh/posts/claude-fable-5-mythos-5)
 - [Launch a Company Website and Contact Channel Fast with Cloudflare + Resend](https://domc.me/en/posts/fast-setup-company-landing-page)
 - [用 Cloudflare + Resend 快速把官网和联系入口上线](https://domc.me/zh/posts/fast-setup-company-landing-page)
-- [My Daily AI Workflow: Cutting $150/Month with the Right Model Mix](https://domc.me/en/posts/ai-my-daily-workflow)
-- [我的日常 AI 工作流：如何组合使用省下 150 美元/月](https://domc.me/zh/posts/ai-my-daily-workflow)
 <!-- BLOG-POST-LIST:END -->
 
 **[➡️ Read More Posts](https://domc.me)**
